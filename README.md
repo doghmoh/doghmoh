@@ -1,78 +1,47 @@
-<img src="./hero.svg" width="100%" alt="Doghmoh, full stack developer for web and mobile. A request travels from React to Express to the database and back." />
+# You have 300 milliseconds.
 
-```http
-GET /doghmoh HTTP/1.1
-Accept: curious-humans, recruiters, collaborators
+That's about how long an app has before a tap starts to feel slow.<br>
+I'm **Doghmoh**, and I build everything that happens inside that window.
 
-HTTP/1.1 200 OK
-```
-
-```json
-{
-  "name": "Doghmoh",
-  "role": "Software Engineer, Full Stack",
-  "builds": ["web apps", "mobile apps", "the APIs behind them"],
-  "obsessed_with": "making things feel instant",
-  "open_to_work": true
-}
-```
-
-### Pick an endpoint
-
-<details>
-<summary><b><code>GET /stack</code></b> &nbsp; what I build with</summary>
 <br>
 
-| Layer | Tools |
-|:--|:--|
-| **Web** | React, Tailwind CSS, JavaScript, Bootstrap, jQuery |
-| **Mobile** | React Native |
-| **Server** | Node.js, Express, REST APIs |
-| **Always** | Database design, performance, usable UI |
+| Time | What happens | Where I come in |
+|--:|:--|:--|
+| `0 ms` | A thumb touches the screen | A button that's easy to find and hard to miss |
+| `16 ms` | The screen reacts | **React** and **React Native**, so it never feels frozen |
+| `50 ms` | A request leaves the phone | Small payloads, because not everyone has fast internet |
+| `120 ms` | The server picks it up | **Node.js** and **Express**, with APIs that make sense |
+| `180 ms` | The database answers | Queries that fetch what's needed and nothing else |
+| `300 ms` | The result appears | The user never thinks about any of this |
 
-</details>
+**That last row is the job.**
 
-<details>
-<summary><b><code>GET /projects</code></b> &nbsp; things I've shipped</summary>
 <br>
 
-**[Project one](https://github.com/USERNAME/REPO)**: the problem it solves, in one sentence.
-<br><sub>React, Node.js</sub>
+## What I believe
 
-**[Project two](https://github.com/USERNAME/REPO)**: the problem it solves, in one sentence.
-<br><sub>React Native, Express</sub>
+**Fast is a feature.** Nobody compliments a loading spinner.
 
-</details>
+**Boring code ages well.** I'd rather be understood than look clever.
 
-<details>
-<summary><b><code>GET /how-i-work</code></b> &nbsp; my defaults</summary>
+**The cheap phone is the real test.** If it runs well there, it runs well anywhere.
+
 <br>
 
-```diff
-+ measure first, then optimize
-+ code the next developer can read
-+ design for slow phones and bad connections
-- clever code nobody can maintain
-- "it works on my machine"
-```
+## Selected work
 
-</details>
+**[Project name](https://github.com/doghmoh)**<br>
+Who it helps, and what they can do now that they couldn't before.
 
-<details>
-<summary><b><code>DELETE /bugs</code></b> &nbsp; try it</summary>
+**[Project name](https://github.com/doghmoh)**<br>
+Who it helps, and what they can do now that they couldn't before.
+
 <br>
 
-```http
-HTTP/1.1 202 Accepted
-Retry-After: forever
-```
+## Your turn
 
-</details>
+Got an app that feels slow, or an idea that doesn't exist yet?
 
-### `POST /collaborate`
+**[Write to me](mailto:YOUR@EMAIL.COM)** or find me on **[LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN)**.
 
-This one really works. Click it and send me a request.
-
-<a href="https://github.com/doghmoh/doghmoh/issues/new?title=Collaboration%20request"><kbd> <br> &nbsp; Send request → &nbsp; <br> </kbd></a>
-
-Prefer something private? [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN) or [email](mailto:YOUR@EMAIL.COM)
+<sub>Reading this took you longer than 300 ms. Thanks for staying.</sub>
