@@ -28,16 +28,6 @@ I'm **Doghmoh**, and I build everything that happens inside that window.
 
 <br>
 
-## Selected work
-
-**[Project name](https://github.com/doghmoh)**<br>
-Who it helps, and what they can do now that they couldn't before.
-
-**[Project name](https://github.com/doghmoh)**<br>
-Who it helps, and what they can do now that they couldn't before.
-
-<br>
-
 ## Your turn
 
 Got an app that feels slow, or an idea that doesn't exist yet?
