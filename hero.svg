@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" role="img" aria-label="Doghmoh, full stack developer">
+  <style>
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+    .packet { animation: trip 5s ease-in-out infinite; }
+    @keyframes trip {
+      0%   { transform: translateX(0);     fill: #FF7A45; }
+      49%  { transform: translateX(594px); fill: #FF7A45; }
+      51%  { transform: translateX(594px); fill: #5AD1A0; }
+      100% { transform: translateX(0);     fill: #5AD1A0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .packet { animation: none; }
+    }
+  </style>
+
+  <rect width="860" height="310" rx="16" fill="#12141C"/>
+
+  <text x="44" y="112" class="sans" font-size="84" font-weight="800" letter-spacing="-3" fill="#F2EFE6">Doghmoh</text>
+  <text x="48" y="152" class="sans" font-size="21" fill="#A3AABD">Full stack developer, from the tap to the table row.</text>
+
+  <path d="M218 236H345M515 236H642" stroke="#3A4054" stroke-width="2"/>
+
+  <g class="mono" text-anchor="middle">
+    <text x="281" y="220" fill="#FF7A45">GET /idea</text>
+    <text x="281" y="261" fill="#5AD1A0">200 OK</text>
+    <text x="578" y="220" fill="#FF7A45">query</text>
+    <text x="578" y="261" fill="#5AD1A0">rows</text>
+  </g>
+
+  <circle class="packet" cx="133" cy="236" r="7" fill="#FF7A45"/>
+
+  <g fill="#1C202C" stroke="#3A4054" stroke-width="2">
+    <rect x="48" y="208" width="170" height="56" rx="10"/>
+    <rect x="345" y="208" width="170" height="56" rx="10"/>
+    <rect x="642" y="208" width="170" height="56" rx="10"/>
+  </g>
+
+  <g class="sans" font-size="16" font-weight="600" fill="#F2EFE6" text-anchor="middle">
+    <text x="133" y="242">React + Native</text>
+    <text x="430" y="242">Node + Express</text>
+    <text x="727" y="242">Database</text>
+  </g>
+</svg>
