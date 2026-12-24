@@ -73,6 +73,6 @@ Retry-After: forever
 
 This one really works. Click it and send me a request.
 
-<a href="https://github.com/USERNAME/USERNAME/issues/new?title=POST%20%2Fcollaborate&body=**Who%20are%20you%3F**%0A%0A**What%20are%20we%20building%3F**%0A%0A**When%20do%20we%20start%3F**%0A"><kbd> <br> &nbsp; Send request → &nbsp; <br> </kbd></a>
+<a href="https://github.com/doghmoh/doghmoh/issues/new?title=Collaboration%20request"><kbd> <br> &nbsp; Send request → &nbsp; <br> </kbd></a>
 
 Prefer something private? [LinkedIn](https://linkedin.com/in/YOUR-LINKEDIN) or [email](mailto:YOUR@EMAIL.COM)
